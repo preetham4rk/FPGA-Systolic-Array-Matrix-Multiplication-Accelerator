@@ -1,0 +1,11 @@
+# Vivado / xsim generated files
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+*.backup.*
+*.vcd
+vivado_mb_proj/
